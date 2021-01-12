@@ -46,4 +46,14 @@ Special notes:
 * please be aware of the fact that in JMeter javascript is not ran, therefore one check is to be sure what you have in Browser (Chrome, Firefox, IE) you also have in JMeter
 
 
+ **WF.step.3)**
+* using Regular Expression Extractor is one of the fastest way of getting data from a webpage
+* you can use a different method if it's easier
+* you can use https://regex101.com/ to create the Regular Expression for a specific data to be extracted
+* data is saved in an array in JMeter
+* an array in JMeter is addressed like this:  ${a_1}, ${a_2}, ${a_3}, so using "_" is a way of specifying the index from the array
+* you cannot use construct ${a_${i}} if you want to address dynamically different index from the array, but the way you can address it is to use __V function
+* you can address ${__V(a_${i})} this way if ${i}==5, then you are actually addressing ${a_5}; so first it's evaluated the ${i} variable and after that it simply address the index from that specific array
+* you can validate the values returned during the run using Debug Sampler and View Results Tree listener. In the View Results Tree look for Debug Sampler and click on it. Go to Results and find the variable you are looking for. The important thing is to have the Debug Sampler after that step where you are getting the data in the array. 
+
 > *  ## Special [[settings](https://github.com/sebiboga/shaqo_doon_crawlers/wiki/Settings)] for JMeter tool
