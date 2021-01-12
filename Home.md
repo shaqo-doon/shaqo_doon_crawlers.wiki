@@ -27,6 +27,7 @@ See the Project : [here](https://github.com/sebiboga/shaqo_doon_crawlers/project
    4. using the API to insert in shaqo doon database, use HTTP REQUEST sampler with POST method and send the data grabbed at previous step
 
  **WF.step.1)**
+
     * you can set the ${company} value using Test Plan section if you want
     * you can use User Defined Variables to set the value for ${company}
     * Value for ${company} need to be unique within the whole database, therefore you can use the name of the company but don't use spaces
