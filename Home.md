@@ -28,9 +28,9 @@ See the Project : [here](https://github.com/sebiboga/shaqo_doon_crawlers/project
 
  **WF.step.1)**
 
-    * you can set the ${company} value using Test Plan section if you want
-    * you can use User Defined Variables to set the value for ${company}
-    * Value for ${company} need to be unique within the whole database, therefore you can use the name of the company but don't use spaces
+* you can set the ${company} value using Test Plan section if you want
+* you can use User Defined Variables to set the value for ${company}
+* Value for ${company} need to be unique within the whole database, therefore you can use the name of the company but don't use spaces
  
 
 
