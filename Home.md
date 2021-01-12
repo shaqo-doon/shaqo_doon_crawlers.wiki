@@ -25,6 +25,12 @@ See the Project : [here](https://github.com/sebiboga/shaqo_doon_crawlers/project
    2. using a HTTP REQUEST, get the page with open position
    3. using RegEx, split the data in corresponding array 
    4. using the API to insert in shaqo doon database, use HTTP REQUEST sampler with POST method and send the data grabbed at previous step
+Special notes:
+* you can use Debug Sampler when developing the JMeter script
+* you can use View Results tree to see everything is working fine
+* once script is working do not forget to push the script in this repository (use SourceTree app to make this easy)
+* from time to time you need to review the script because webpages are continuously changing
+
 
  **WF.step.1)**
 
@@ -32,6 +38,12 @@ See the Project : [here](https://github.com/sebiboga/shaqo_doon_crawlers/project
 * you can use User Defined Variables to set the value for ${company}
 * Value for ${company} need to be unique within the whole database, therefore you can use the name of the company but don't use spaces
  
+
+ **WF.step.2)**
+* use HTTP REQUEST sampler and get the data in JMeter 
+* do not forget about parameters you need to send along with the URL; maybe query string is needed or a specific payload
+* do not forget about HTTP Headers needed for this specific call
+* please be aware of the fact that in JMeter javascript is not ran, therefore one check is to be sure what you have in Browser (Chrome, Firefox, IE) you also have in JMeter
 
 
 > *  Special [[settings](https://github.com/sebiboga/shaqo_doon_crawlers/wiki/Settings)] for JMeter tool
