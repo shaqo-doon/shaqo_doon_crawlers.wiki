@@ -55,5 +55,6 @@ Special notes:
 * you cannot use construct ${a_${i}} if you want to address dynamically different index from the array, but the way you can address it is to use __V function
 * you can address ${__V(a_${i})} this way if ${i}==5, then you are actually addressing ${a_5}; so first it's evaluated the ${i} variable and after that it simply address the index from that specific array
 * you can validate the values returned during the run using Debug Sampler and View Results Tree listener. In the View Results Tree look for Debug Sampler and click on it. Go to Results and find the variable you are looking for. The important thing is to have the Debug Sampler after that step where you are getting the data in the array. 
+* not all expression from regex101 is working same way in JMeter, therefore you need to revalidate the expression in JMeter (in View Results Tree on the Response of a specific controller tick the checkbox: RegEx and then just write the regEx in the Find input text area)
 
 > *  ## Special [[settings](https://github.com/sebiboga/shaqo_doon_crawlers/wiki/Settings)] for JMeter tool
