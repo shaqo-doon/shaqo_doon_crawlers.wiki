@@ -3,12 +3,12 @@ Welcome to the shaqo_doon_crawlers wiki!
 
 See the Project : [here](https://github.com/sebiboga/shaqo_doon_crawlers/projects/1)
 
-> About crawler
+> ## About crawler
 1. manually find the CAREER page for each company
 2. investigate if the open positions are presented in response for that page or there's an AJAX call to a specific feed that return jobs
 3. check the method used : GET or POST
 
-> About scrapper
+> ## About scrapper
 
  * The process of getting some data from a webpage is called scraper.
  * we are going to scrape some data related to jobs from company's webpages
@@ -19,7 +19,7 @@ See the Project : [here](https://github.com/sebiboga/shaqo_doon_crawlers/project
 4. country
 5. link to original job offer detail   
 
-> How to create a scrapper in JMeter?
+> ## How to create a scrapper in JMeter?
  * WORKFLOW 
    1. set the ${company} variable's value to a unique key corresponding to the company you are about to get the open positions
    2. using a HTTP REQUEST, get the page with open position
@@ -46,4 +46,4 @@ Special notes:
 * please be aware of the fact that in JMeter javascript is not ran, therefore one check is to be sure what you have in Browser (Chrome, Firefox, IE) you also have in JMeter
 
 
-> *  Special [[settings](https://github.com/sebiboga/shaqo_doon_crawlers/wiki/Settings)] for JMeter tool
+> *  ## Special [[settings](https://github.com/sebiboga/shaqo_doon_crawlers/wiki/Settings)] for JMeter tool
