@@ -34,4 +34,4 @@ See the Project : [here](https://github.com/sebiboga/shaqo_doon_crawlers/project
  
 
 
-> *  Special [[settings](https://github.com/sebiboga/shaqo_doon_crawlers/wiki/Settings)]
+> *  Special [[settings](https://github.com/sebiboga/shaqo_doon_crawlers/wiki/Settings)] for JMeter tool
